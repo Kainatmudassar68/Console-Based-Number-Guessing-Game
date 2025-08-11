@@ -1,0 +1,4 @@
+Player Name: kainat
+Game Difficulty Level: Easy
+Final Score: 75
+Game result: won
